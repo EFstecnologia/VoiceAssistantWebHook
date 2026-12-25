@@ -8,7 +8,7 @@ You'll be able to do stuff like this:
 
 The best way to create your custom interactions with API.AI on Android is by using [AutoVoice Natural Language](https://play.google.com/store/apps/details?id=com.joaomgcd.autovoice).
 
-You can use this to allow API.AI to access other APIs. Included is an example that gets the current weather from the Yahoo Weather API.
+You can use this to allow API.AI to access /rootother APIs. Included is an example that gets the current weather from the Yahoo Weather API.
 
 You start by creating an intent in API.AI and then create a handler for that intent in the webhook to make it do whatever you want.
 
